@@ -19,17 +19,16 @@ jobs:
           ref: thsafe-runtime-diagnostic
           fetch-depth: 0
 
-      - name: Wait for Hostinger deployment
-        run: sleep 150
+      - name: Wait briefly for deployment
+        run: sleep 10
 
-      - name: Probe Hostinger and diagnostic topic
+      - name: Probe Hostinger
         shell: bash
         run: |
           set -uo pipefail
           mkdir -p .thsafe-runtime
           tmp="$(mktemp -d)"
           base='https://lightsalmon-oryx-472555.hostingersite.com'
-          topic='https://ntfy.sh/thsafe-runtime-c75fb0b0-9120-4cd8-850f-99fd22fc302d/json?poll=1&since=all'
 
           probe() {
             name="$1"; url="$2"
@@ -42,7 +41,6 @@ jobs:
           probe login "$base/login"
           probe health "$base/health"
           probe finance "$base/health/finance"
-          probe ntfy "$topic"
 
           python3 - "$tmp" <<'PY'
           import json, sys
@@ -60,9 +58,7 @@ jobs:
                   body = raw
                   if parse_json and raw:
                       try: body = json.loads(raw)
-                      except Exception:
-                          try: body = [json.loads(line) for line in raw.splitlines() if line.strip()]
-                          except Exception: body = raw[:10000]
+                      except Exception: body = raw[:10000]
               return {
                   'status': int(read(name, 'code') or '0'),
                   'headers': read(name, 'headers', 5000),
@@ -74,7 +70,6 @@ jobs:
               'login': endpoint('login', parse_json=False, include_body=False),
               'health': endpoint('health'),
               'finance': endpoint('finance'),
-              'ntfy': endpoint('ntfy'),
           }
           Path('.thsafe-runtime/result.json').write_text(
               json.dumps(out, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
