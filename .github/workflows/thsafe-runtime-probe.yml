@@ -20,7 +20,7 @@ jobs:
           fetch-depth: 0
 
       - name: Wait for Hostinger deployment
-        run: sleep 120
+        run: sleep 150
 
       - name: Probe Hostinger and diagnostic topic
         shell: bash
@@ -50,7 +50,7 @@ jobs:
           from pathlib import Path
 
           tmp = Path(sys.argv[1])
-          def read(name, suffix, limit=24000):
+          def read(name, suffix, limit=30000):
               p = tmp / f'{name}.{suffix}'
               return p.read_text(encoding='utf-8', errors='replace')[:limit] if p.exists() else ''
           def endpoint(name, parse_json=True, include_body=True):
@@ -62,7 +62,7 @@ jobs:
                       try: body = json.loads(raw)
                       except Exception:
                           try: body = [json.loads(line) for line in raw.splitlines() if line.strip()]
-                          except Exception: body = raw[:8000]
+                          except Exception: body = raw[:10000]
               return {
                   'status': int(read(name, 'code') or '0'),
                   'headers': read(name, 'headers', 5000),
