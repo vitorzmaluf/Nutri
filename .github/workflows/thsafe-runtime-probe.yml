@@ -19,8 +19,8 @@ jobs:
           ref: thsafe-runtime-diagnostic
           fetch-depth: 0
 
-      - name: Wait briefly for deployment
-        run: sleep 45
+      - name: Wait for Hostinger deployment
+        run: sleep 120
 
       - name: Probe Hostinger and diagnostic topic
         shell: bash
@@ -50,7 +50,7 @@ jobs:
           from pathlib import Path
 
           tmp = Path(sys.argv[1])
-          def read(name, suffix, limit=16000):
+          def read(name, suffix, limit=24000):
               p = tmp / f'{name}.{suffix}'
               return p.read_text(encoding='utf-8', errors='replace')[:limit] if p.exists() else ''
           def endpoint(name, parse_json=True, include_body=True):
@@ -62,7 +62,7 @@ jobs:
                       try: body = json.loads(raw)
                       except Exception:
                           try: body = [json.loads(line) for line in raw.splitlines() if line.strip()]
-                          except Exception: body = raw[:4000]
+                          except Exception: body = raw[:8000]
               return {
                   'status': int(read(name, 'code') or '0'),
                   'headers': read(name, 'headers', 5000),
@@ -87,5 +87,8 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add .thsafe-runtime/result.json
+          if git diff --cached --quiet; then
+            exit 0
+          fi
           git commit -m 'record TH SAFE runtime result [skip probe]'
           git push origin HEAD:thsafe-runtime-diagnostic
