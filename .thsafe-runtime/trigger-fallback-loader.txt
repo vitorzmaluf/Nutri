@@ -1,0 +1,1 @@
+validate safe finance loader and fallback mode
