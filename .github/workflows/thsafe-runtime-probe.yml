@@ -20,7 +20,7 @@ jobs:
           fetch-depth: 0
 
       - name: Wait briefly for deployment
-        run: sleep 10
+        run: sleep 25
 
       - name: Probe Hostinger
         shell: bash
@@ -41,6 +41,7 @@ jobs:
           probe login "$base/login"
           probe health "$base/health"
           probe finance "$base/health/finance"
+          probe tiny "$base/health/tiny-oauth"
 
           python3 - "$tmp" <<'PY'
           import json, sys
@@ -70,6 +71,7 @@ jobs:
               'login': endpoint('login', parse_json=False, include_body=False),
               'health': endpoint('health'),
               'finance': endpoint('finance'),
+              'tiny': endpoint('tiny'),
           }
           Path('.thsafe-runtime/result.json').write_text(
               json.dumps(out, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
