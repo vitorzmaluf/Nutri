@@ -1,0 +1,1 @@
+finance smoke validation after schema bootstrap
