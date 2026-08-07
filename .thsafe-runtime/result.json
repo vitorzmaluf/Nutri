@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-08-07T14:31:39.319066+00:00",
+  "checked_at": "2026-08-07T15:00:46.186966+00:00",
   "login": {
     "status": 200,
-    "headers": "HTTP/2 200 \ndate: Fri, 07 Aug 2026 14:31:38 GMT\ncontent-type: text/html; charset=utf-8\nvary: Accept-Encoding\nx-thsafe-finance-boot: finance\ncross-origin-opener-policy: same-origin\ncross-origin-resource-policy: same-origin\norigin-agent-cluster: ?1\nreferrer-policy: no-referrer\nstrict-transport-security: max-age=15552000; includeSubDomains\nx-content-type-options: nosniff\nx-dns-prefetch-control: off\nx-download-options: noopen\nx-frame-options: SAMEORIGIN\nx-permitted-cross-domain-policies: none\nx-xss-protection: 0\nratelimit-policy: 300;w=60\nratelimit-limit: 300\nratelimit-remaining: 299\nratelimit-reset: 60\nset-cookie: thsafe_app_sid=s%3AZTH2JcM3MQQ9NJiiPrkss7mkT1R4o7lM.EdbmeDSnXl0Op7rE1x5nSFRHM9jn2LWbLn%2B8eNt8wUM; Path=/; Expires=Sat, 08 Aug 2026 00:31:38 GMT; HttpOnly; Secure; SameSite=Lax\nplatform: hostinger\npanel: hpanel\ncontent-security-policy: upgrade-insecure-requests\nserver: hcdn\nx-hcdn-request-id: eef3b730d4619ccc550770a310edaace-phx-edge5\nx-hcdn-cache-status: DYNAMIC\nx-hcdn-upstream-rt: 0.178\n\n",
+    "headers": "HTTP/2 200 \ndate: Fri, 07 Aug 2026 15:00:45 GMT\ncontent-type: text/html; charset=utf-8\nvary: Accept-Encoding\nx-thsafe-finance-boot: finance\ncross-origin-opener-policy: same-origin\ncross-origin-resource-policy: same-origin\norigin-agent-cluster: ?1\nreferrer-policy: no-referrer\nstrict-transport-security: max-age=15552000; includeSubDomains\nx-content-type-options: nosniff\nx-dns-prefetch-control: off\nx-download-options: noopen\nx-frame-options: SAMEORIGIN\nx-permitted-cross-domain-policies: none\nx-xss-protection: 0\nratelimit-policy: 300;w=60\nratelimit-limit: 300\nratelimit-remaining: 299\nratelimit-reset: 60\nset-cookie: thsafe_app_sid=s%3AmEtFBpSAydN56aMnlPHh8gKzhoOOXmtb.U6Zx%2BHcf7HjEZLbeW8t46ZjNuIHzEjdnZsZJ%2BGANsBg; Path=/; Expires=Sat, 08 Aug 2026 01:00:45 GMT; HttpOnly; Secure; SameSite=Lax\nplatform: hostinger\npanel: hpanel\ncontent-security-policy: upgrade-insecure-requests\nserver: hcdn\nx-hcdn-request-id: d7338343f2d60cd17d351805cd4d99cb-phx-edge8\nx-hcdn-cache-status: DYNAMIC\nx-hcdn-upstream-rt: 0.171\n\n",
     "body": null,
     "error": ""
   },
   "health": {
     "status": 200,
-    "headers": "HTTP/2 200 \ndate: Fri, 07 Aug 2026 14:31:38 GMT\ncontent-type: application/json; charset=utf-8\nvary: Accept-Encoding\nx-thsafe-finance-boot: finance\ncross-origin-opener-policy: same-origin\ncross-origin-resource-policy: same-origin\norigin-agent-cluster: ?1\nreferrer-policy: no-referrer\nstrict-transport-security: max-age=15552000; includeSubDomains\nx-content-type-options: nosniff\nx-dns-prefetch-control: off\nx-download-options: noopen\nx-frame-options: SAMEORIGIN\nx-permitted-cross-domain-policies: none\nx-xss-protection: 0\nratelimit-policy: 300;w=60\nratelimit-limit: 300\nratelimit-remaining: 298\nratelimit-reset: 60\nplatform: hostinger\npanel: hpanel\ncontent-security-policy: upgrade-insecure-requests\nserver: hcdn\nx-hcdn-request-id: 74f576a02339822ccd5b5e400aae7034-phx-edge5\nx-hcdn-cache-status: DYNAMIC\nx-hcdn-upstream-rt: 0.182\n\n",
+    "headers": "HTTP/2 200 \ndate: Fri, 07 Aug 2026 15:00:45 GMT\ncontent-type: application/json; charset=utf-8\nvary: Accept-Encoding\nx-thsafe-finance-boot: finance\ncross-origin-opener-policy: same-origin\ncross-origin-resource-policy: same-origin\norigin-agent-cluster: ?1\nreferrer-policy: no-referrer\nstrict-transport-security: max-age=15552000; includeSubDomains\nx-content-type-options: nosniff\nx-dns-prefetch-control: off\nx-download-options: noopen\nx-frame-options: SAMEORIGIN\nx-permitted-cross-domain-policies: none\nx-xss-protection: 0\nratelimit-policy: 300;w=60\nratelimit-limit: 300\nratelimit-remaining: 298\nratelimit-reset: 60\nplatform: hostinger\npanel: hpanel\ncontent-security-policy: upgrade-insecure-requests\nserver: hcdn\nx-hcdn-request-id: e9bb876a0651c503502edadd25a27c12-phx-edge5\nx-hcdn-cache-status: DYNAMIC\nx-hcdn-upstream-rt: 0.166\n\n",
     "body": {
       "ok": true,
       "service": "thsafe-app",
       "node": "v22.18.0",
       "env": "production",
-      "uptime_seconds": 34,
+      "uptime_seconds": 1077,
       "finance_boot": {
         "release": "finance-hub-v3-worker",
         "mode": "finance",
@@ -24,10 +24,10 @@
         "boot_error": null,
         "state": {
           "status": "running",
-          "workerId": "finance-worker:br-asc-web811.main-hosting.eu:566611:876f2cd5",
-          "startedAt": "2026-08-07T14:31:08.134Z",
+          "workerId": "finance-worker:br-asc-web811.main-hosting.eu:1089649:15f396aa",
+          "startedAt": "2026-08-07T14:42:51.508Z",
           "stoppedAt": null,
-          "lastLoopAt": "2026-08-07T14:31:38.215Z",
+          "lastLoopAt": "2026-08-07T15:00:44.971Z",
           "lastJobAt": null,
           "lastError": null
         }
@@ -37,7 +37,7 @@
   },
   "finance": {
     "status": 200,
-    "headers": "HTTP/2 200 \ndate: Fri, 07 Aug 2026 14:31:39 GMT\ncontent-type: application/json; charset=utf-8\nvary: Accept-Encoding\nx-thsafe-finance-boot: finance\ncross-origin-opener-policy: same-origin\ncross-origin-resource-policy: same-origin\norigin-agent-cluster: ?1\nreferrer-policy: no-referrer\nstrict-transport-security: max-age=15552000; includeSubDomains\nx-content-type-options: nosniff\nx-dns-prefetch-control: off\nx-download-options: noopen\nx-frame-options: SAMEORIGIN\nx-permitted-cross-domain-policies: none\nx-xss-protection: 0\nratelimit-policy: 300;w=60\nratelimit-limit: 300\nratelimit-remaining: 297\nratelimit-reset: 60\nplatform: hostinger\npanel: hpanel\ncontent-security-policy: upgrade-insecure-requests\nserver: hcdn\nx-hcdn-request-id: 6ded30f6ea0b0629dd509c14ea87f1aa-phx-edge8\nx-hcdn-cache-status: DYNAMIC\nx-hcdn-upstream-rt: 0.267\n\n",
+    "headers": "HTTP/2 200 \ndate: Fri, 07 Aug 2026 15:00:45 GMT\ncontent-type: application/json; charset=utf-8\nvary: Accept-Encoding\nx-thsafe-finance-boot: finance\ncross-origin-opener-policy: same-origin\ncross-origin-resource-policy: same-origin\norigin-agent-cluster: ?1\nreferrer-policy: no-referrer\nstrict-transport-security: max-age=15552000; includeSubDomains\nx-content-type-options: nosniff\nx-dns-prefetch-control: off\nx-download-options: noopen\nx-frame-options: SAMEORIGIN\nx-permitted-cross-domain-policies: none\nx-xss-protection: 0\nratelimit-policy: 300;w=60\nratelimit-limit: 300\nratelimit-remaining: 297\nratelimit-reset: 60\nplatform: hostinger\npanel: hpanel\ncontent-security-policy: upgrade-insecure-requests\nserver: hcdn\nx-hcdn-request-id: 34ee2c3af52bddef0c2e0fe7d804c11f-phx-edge7\nx-hcdn-cache-status: DYNAMIC\nx-hcdn-upstream-rt: 0.249\n\n",
     "body": {
       "ok": true,
       "service": "thsafe-app",
@@ -51,18 +51,18 @@
         "boot_error": null,
         "state": {
           "status": "running",
-          "workerId": "finance-worker:br-asc-web811.main-hosting.eu:566611:876f2cd5",
-          "startedAt": "2026-08-07T14:31:08.134Z",
+          "workerId": "finance-worker:br-asc-web811.main-hosting.eu:1089649:15f396aa",
+          "startedAt": "2026-08-07T14:42:51.508Z",
           "stoppedAt": null,
-          "lastLoopAt": "2026-08-07T14:31:38.215Z",
+          "lastLoopAt": "2026-08-07T15:00:44.971Z",
           "lastJobAt": null,
           "lastError": null
         }
       },
       "bootstrap": {
         "status": "ready",
-        "startedAt": "2026-08-07T14:31:08.104Z",
-        "finishedAt": "2026-08-07T14:31:08.126Z",
+        "startedAt": "2026-08-07T14:42:51.482Z",
+        "finishedAt": "2026-08-07T14:42:51.499Z",
         "dbVersion": "11.8.8-MariaDB-log",
         "currentMigration": null,
         "statementNumber": null,
@@ -157,7 +157,7 @@
   },
   "tiny": {
     "status": 200,
-    "headers": "HTTP/2 200 \ndate: Fri, 07 Aug 2026 14:31:39 GMT\ncontent-type: application/json; charset=utf-8\nvary: Accept-Encoding\nx-thsafe-finance-boot: finance\ncross-origin-opener-policy: same-origin\ncross-origin-resource-policy: same-origin\norigin-agent-cluster: ?1\nreferrer-policy: no-referrer\nstrict-transport-security: max-age=15552000; includeSubDomains\nx-content-type-options: nosniff\nx-dns-prefetch-control: off\nx-download-options: noopen\nx-frame-options: SAMEORIGIN\nx-permitted-cross-domain-policies: none\nx-xss-protection: 0\nratelimit-policy: 300;w=60\nratelimit-limit: 300\nratelimit-remaining: 296\nratelimit-reset: 60\nplatform: hostinger\npanel: hpanel\ncontent-security-policy: upgrade-insecure-requests\nserver: hcdn\nx-hcdn-request-id: 52262bfe64455673ed68875e7392998c-phx-edge8\nx-hcdn-cache-status: DYNAMIC\nx-hcdn-upstream-rt: 0.175\n\n",
+    "headers": "HTTP/2 200 \ndate: Fri, 07 Aug 2026 15:00:46 GMT\ncontent-type: application/json; charset=utf-8\nvary: Accept-Encoding\nx-thsafe-finance-boot: finance\ncross-origin-opener-policy: same-origin\ncross-origin-resource-policy: same-origin\norigin-agent-cluster: ?1\nreferrer-policy: no-referrer\nstrict-transport-security: max-age=15552000; includeSubDomains\nx-content-type-options: nosniff\nx-dns-prefetch-control: off\nx-download-options: noopen\nx-frame-options: SAMEORIGIN\nx-permitted-cross-domain-policies: none\nx-xss-protection: 0\nratelimit-policy: 300;w=60\nratelimit-limit: 300\nratelimit-remaining: 296\nratelimit-reset: 60\nplatform: hostinger\npanel: hpanel\ncontent-security-policy: upgrade-insecure-requests\nserver: hcdn\nx-hcdn-request-id: ce12636e31703fabdacce7a5535377a1-phx-edge9\nx-hcdn-cache-status: DYNAMIC\nx-hcdn-upstream-rt: 0.175\n\n",
     "body": {
       "ok": true,
       "enabled": true,
@@ -187,13 +187,23 @@
       "scope": "openid",
       "integrations": [
         {
-          "id": 2,
-          "company_id": 1,
+          "id": 3,
+          "company_id": 2,
           "status": "disconnected",
           "active": 1,
           "last_error_message": "",
           "connected_at": null,
           "last_success_at": null,
+          "company_name": "GUARDIAN"
+        },
+        {
+          "id": 2,
+          "company_id": 1,
+          "status": "connected",
+          "active": 1,
+          "last_error_message": "",
+          "connected_at": "2026-08-07T14:37:56.000Z",
+          "last_success_at": "2026-08-07T14:37:56.000Z",
           "company_name": "TH SAFE"
         },
         {
@@ -207,7 +217,22 @@
           "company_name": null
         }
       ],
-      "oauth_states": []
+      "oauth_states": [
+        {
+          "company_id": 2,
+          "integration_id": 3,
+          "expires_at": "2026-08-07T14:44:12.000Z",
+          "consumed_at": "2026-08-07T14:34:12.000Z",
+          "created_at": "2026-08-07T14:34:12.000Z"
+        },
+        {
+          "company_id": 1,
+          "integration_id": 2,
+          "expires_at": "2026-08-07T14:43:59.000Z",
+          "consumed_at": "2026-08-07T14:33:59.000Z",
+          "created_at": "2026-08-07T14:33:59.000Z"
+        }
+      ]
     },
     "error": ""
   }
