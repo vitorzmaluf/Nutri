@@ -1,33 +1,48 @@
 {
-  "checked_at": "2026-08-07T12:28:39.292059+00:00",
+  "checked_at": "2026-08-07T12:35:27.284011+00:00",
   "login": {
     "status": 200,
-    "headers": "HTTP/2 200 \ndate: Fri, 07 Aug 2026 12:28:38 GMT\ncontent-type: text/html; charset=utf-8\nvary: Accept-Encoding\ncross-origin-opener-policy: same-origin\ncross-origin-resource-policy: same-origin\norigin-agent-cluster: ?1\nreferrer-policy: no-referrer\nstrict-transport-security: max-age=15552000; includeSubDomains\nx-content-type-options: nosniff\nx-dns-prefetch-control: off\nx-download-options: noopen\nx-frame-options: SAMEORIGIN\nx-permitted-cross-domain-policies: none\nx-xss-protection: 0\nratelimit-policy: 300;w=60\nratelimit-limit: 300\nratelimit-remaining: 299\nratelimit-reset: 60\nset-cookie: thsafe_app_sid=s%3A0wyCN0CgbvNqUPEXBNpRO2G2vZABafYR.KKREXJzZzP027%2FbX9za9Zkc5MhQm7%2Bs05%2BTQLrsqj6w; Path=/; Expires=Fri, 07 Aug 2026 22:28:38 GMT; HttpOnly; Secure; SameSite=Lax\nplatform: hostinger\npanel: hpanel\ncontent-security-policy: upgrade-insecure-requests\nserver: hcdn\nx-hcdn-request-id: 05802e77fc5d23d2140402adec7fdb8b-bos-edge2\nx-hcdn-cache-status: DYNAMIC\nx-hcdn-upstream-rt: 0.143\n\n",
+    "headers": "HTTP/2 200 \ndate: Fri, 07 Aug 2026 12:35:26 GMT\ncontent-type: text/html; charset=utf-8\nvary: Accept-Encoding\ncross-origin-opener-policy: same-origin\ncross-origin-resource-policy: same-origin\norigin-agent-cluster: ?1\nreferrer-policy: no-referrer\nstrict-transport-security: max-age=15552000; includeSubDomains\nx-content-type-options: nosniff\nx-dns-prefetch-control: off\nx-download-options: noopen\nx-frame-options: SAMEORIGIN\nx-permitted-cross-domain-policies: none\nx-xss-protection: 0\nratelimit-policy: 300;w=60\nratelimit-limit: 300\nratelimit-remaining: 299\nratelimit-reset: 60\nset-cookie: thsafe_app_sid=s%3AR1yWdL7CADI2y_WhRhsfobffXKCg2zuT.KthReYTyp3FLzeWzd0i01A9BVFYrU%2FTpcVSdTJeLMvM; Path=/; Expires=Fri, 07 Aug 2026 22:35:26 GMT; HttpOnly; Secure; SameSite=Lax\nplatform: hostinger\npanel: hpanel\ncontent-security-policy: upgrade-insecure-requests\nserver: hcdn\nx-hcdn-request-id: 127b422de6a78ac9ce475ff08aebf585-bos-edge1\nx-hcdn-cache-status: DYNAMIC\nx-hcdn-upstream-rt: 0.138\n\n",
     "body": null,
     "error": ""
   },
   "health": {
     "status": 200,
-    "headers": "HTTP/2 200 \ndate: Fri, 07 Aug 2026 12:28:38 GMT\ncontent-type: application/json; charset=utf-8\nvary: Accept-Encoding\ncross-origin-opener-policy: same-origin\ncross-origin-resource-policy: same-origin\norigin-agent-cluster: ?1\nreferrer-policy: no-referrer\nstrict-transport-security: max-age=15552000; includeSubDomains\nx-content-type-options: nosniff\nx-dns-prefetch-control: off\nx-download-options: noopen\nx-frame-options: SAMEORIGIN\nx-permitted-cross-domain-policies: none\nx-xss-protection: 0\nratelimit-policy: 300;w=60\nratelimit-limit: 300\nratelimit-remaining: 298\nratelimit-reset: 60\nplatform: hostinger\npanel: hpanel\ncontent-security-policy: upgrade-insecure-requests\nserver: hcdn\nx-hcdn-request-id: 2d34600ef4b1c0c7b3db2de4d250588e-bos-edge1\nx-hcdn-cache-status: DYNAMIC\nx-hcdn-upstream-rt: 0.124\n\n",
+    "headers": "HTTP/2 200 \ndate: Fri, 07 Aug 2026 12:35:26 GMT\ncontent-type: application/json; charset=utf-8\nvary: Accept-Encoding\ncross-origin-opener-policy: same-origin\ncross-origin-resource-policy: same-origin\norigin-agent-cluster: ?1\nreferrer-policy: no-referrer\nstrict-transport-security: max-age=15552000; includeSubDomains\nx-content-type-options: nosniff\nx-dns-prefetch-control: off\nx-download-options: noopen\nx-frame-options: SAMEORIGIN\nx-permitted-cross-domain-policies: none\nx-xss-protection: 0\nratelimit-policy: 300;w=60\nratelimit-limit: 300\nratelimit-remaining: 298\nratelimit-reset: 60\nplatform: hostinger\npanel: hpanel\ncontent-security-policy: upgrade-insecure-requests\nserver: hcdn\nx-hcdn-request-id: 460150ae4c2d03db2510c3ac7a16ae5f-bos-edge2\nx-hcdn-cache-status: DYNAMIC\nx-hcdn-upstream-rt: 0.126\n\n",
     "body": {
       "ok": true,
       "service": "thsafe-app",
       "node": "v22.18.0",
       "env": "production",
-      "uptime_seconds": 92
+      "uptime_seconds": 115
     },
     "error": ""
   },
   "finance": {
-    "status": 503,
-    "headers": "HTTP/2 503 \ndate: Fri, 07 Aug 2026 12:28:39 GMT\ncontent-type: application/json; charset=utf-8\ncross-origin-opener-policy: same-origin\ncross-origin-resource-policy: same-origin\norigin-agent-cluster: ?1\nreferrer-policy: no-referrer\nstrict-transport-security: max-age=15552000; includeSubDomains\nx-content-type-options: nosniff\nx-dns-prefetch-control: off\nx-download-options: noopen\nx-frame-options: SAMEORIGIN\nx-permitted-cross-domain-policies: none\nx-xss-protection: 0\nratelimit-policy: 300;w=60\nratelimit-limit: 300\nratelimit-remaining: 297\nratelimit-reset: 60\nplatform: hostinger\npanel: hpanel\ncontent-security-policy: upgrade-insecure-requests\nserver: hcdn\nx-hcdn-request-id: b4d2eeb8befe6964720333acaa6b2dc8-bos-edge4\n\n",
+    "status": 200,
+    "headers": "HTTP/2 200 \ndate: Fri, 07 Aug 2026 12:35:27 GMT\ncontent-type: application/json; charset=utf-8\nvary: Accept-Encoding\ncross-origin-opener-policy: same-origin\ncross-origin-resource-policy: same-origin\norigin-agent-cluster: ?1\nreferrer-policy: no-referrer\nstrict-transport-security: max-age=15552000; includeSubDomains\nx-content-type-options: nosniff\nx-dns-prefetch-control: off\nx-download-options: noopen\nx-frame-options: SAMEORIGIN\nx-permitted-cross-domain-policies: none\nx-xss-protection: 0\nratelimit-policy: 300;w=60\nratelimit-limit: 300\nratelimit-remaining: 297\nratelimit-reset: 60\nplatform: hostinger\npanel: hpanel\ncontent-security-policy: upgrade-insecure-requests\nserver: hcdn\nx-hcdn-request-id: 51ef556014f7a1c76dc12d9141346ae6-bos-edge1\nx-hcdn-cache-status: DYNAMIC\nx-hcdn-upstream-rt: 0.203\n\n",
     "body": {
-      "ok": false,
+      "ok": true,
       "service": "thsafe-app",
       "node": "v22.18.0",
       "fetch_available": true,
       "encryption_key_configured": true,
       "tiny_app_credentials_configured": true,
+      "bootstrap": {
+        "status": "ready",
+        "startedAt": "2026-08-07T12:33:34.352Z",
+        "finishedAt": "2026-08-07T12:33:34.364Z",
+        "dbVersion": "11.8.8-MariaDB-log",
+        "currentMigration": null,
+        "statementNumber": null,
+        "statementPreview": null,
+        "applied": [],
+        "skipped": [
+          "006_finance_hub.sql",
+          "007_finance_seed_categories.sql"
+        ],
+        "error": null
+      },
       "modules": [
         {
           "name": "companyAccess",
@@ -87,10 +102,9 @@
         }
       ],
       "schema": {
-        "ok": false,
+        "ok": true,
         "db_version": "11.8.8-MariaDB-log",
-        "existing": [],
-        "missing": [
+        "existing": [
           "user_company_access",
           "integration_secrets",
           "integration_oauth_states",
@@ -106,6 +120,7 @@
           "reconciliation_matches",
           "finance_adjustments"
         ],
+        "missing": [],
         "recorded_migrations": [
           {
             "filename": "001_schema.sql",
@@ -130,11 +145,49 @@
           {
             "filename": "006_document_ocr.sql",
             "applied_at": "2026-07-09T12:03:14.000Z"
+          },
+          {
+            "filename": "006_finance_hub.sql",
+            "applied_at": "2026-08-07T12:32:43.000Z"
+          },
+          {
+            "filename": "007_finance_seed_categories.sql",
+            "applied_at": "2026-08-07T12:32:43.000Z"
           }
         ],
-        "integration_columns": [],
+        "integration_columns": [
+          {
+            "name": "integration_key",
+            "type": "varchar"
+          },
+          {
+            "name": "environment",
+            "type": "enum"
+          },
+          {
+            "name": "status",
+            "type": "enum"
+          },
+          {
+            "name": "external_tenant_id",
+            "type": "varchar"
+          },
+          {
+            "name": "public_key",
+            "type": "varchar"
+          },
+          {
+            "name": "last_success_at",
+            "type": "datetime"
+          },
+          {
+            "name": "last_error_at",
+            "type": "datetime"
+          }
+        ],
         "integration_indexes": [
-          "uk_integrations_provider_name"
+          "uk_integrations_company_provider_key",
+          "uk_integrations_public_key"
         ]
       }
     },
@@ -142,7 +195,7 @@
   },
   "ntfy": {
     "status": 200,
-    "headers": "HTTP/2 200 \nserver: nginx\ndate: Fri, 07 Aug 2026 12:28:39 GMT\ncontent-type: application/x-ndjson; charset=utf-8\naccess-control-allow-origin: *\n\n",
+    "headers": "HTTP/2 200 \nserver: nginx\ndate: Fri, 07 Aug 2026 12:35:27 GMT\ncontent-type: application/x-ndjson; charset=utf-8\naccess-control-allow-origin: *\n\n",
     "body": [
       {
         "id": "VbmaPC7CzQ43",
@@ -161,6 +214,15 @@
         "topic": "thsafe-runtime-c75fb0b0-9120-4cd8-850f-99fd22fc302d",
         "title": "TH SAFE runtime diagnostic",
         "message": "{\"checked_at\":\"2026-08-07T12:27:22.583Z\",\"node\":\"v22.18.0\",\"app_env\":\"production\",\"port\":3000,\"uptime_seconds\":16,\"probe\":{\"status\":0,\"error\":\"connect ECONNREFUSED 127.0.0.1:3000\",\"body\":null}}"
+      },
+      {
+        "id": "hEHzoH7KThk7",
+        "time": 1786105936,
+        "expires": 1786149136,
+        "event": "message",
+        "topic": "thsafe-runtime-c75fb0b0-9120-4cd8-850f-99fd22fc302d",
+        "title": "TH SAFE runtime diagnostic",
+        "message": "{\"checked_at\":\"2026-08-07T12:32:16.428Z\",\"node\":\"v22.18.0\",\"app_env\":\"production\",\"port\":3000,\"uptime_seconds\":16,\"probe\":{\"status\":0,\"error\":\"connect ECONNREFUSED 127.0.0.1:3000\",\"body\":null}}"
       }
     ],
     "error": ""
