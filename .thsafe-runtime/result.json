@@ -1,37 +1,42 @@
 {
-  "checked_at": "2026-08-07T13:00:58.869989+00:00",
+  "checked_at": "2026-08-07T13:11:03.164697+00:00",
   "login": {
     "status": 200,
-    "headers": "HTTP/2 200 \ndate: Fri, 07 Aug 2026 13:00:56 GMT\ncontent-type: text/html; charset=utf-8\nvary: Accept-Encoding\ncross-origin-opener-policy: same-origin\ncross-origin-resource-policy: same-origin\norigin-agent-cluster: ?1\nreferrer-policy: no-referrer\nstrict-transport-security: max-age=15552000; includeSubDomains\nx-content-type-options: nosniff\nx-dns-prefetch-control: off\nx-download-options: noopen\nx-frame-options: SAMEORIGIN\nx-permitted-cross-domain-policies: none\nx-xss-protection: 0\nratelimit-policy: 300;w=60\nratelimit-limit: 300\nratelimit-remaining: 299\nratelimit-reset: 60\nset-cookie: thsafe_app_sid=s%3A6pbSFTO_F4OcGcbq4EeznhWB7ak8CagF.7KZS%2FT64i8fFzbotAlnEXDLKpwb8iGZgpM8hVJSGk1E; Path=/; Expires=Fri, 07 Aug 2026 23:00:56 GMT; HttpOnly; Secure; SameSite=Lax\nplatform: hostinger\npanel: hpanel\ncontent-security-policy: upgrade-insecure-requests\nserver: hcdn\nx-hcdn-request-id: fc8e1c2de5716118f167dcd3d9f463b2-bos-edge4\nx-hcdn-cache-status: DYNAMIC\nx-hcdn-upstream-rt: 2.082\n\n",
+    "headers": "HTTP/2 200 \ndate: Fri, 07 Aug 2026 13:11:02 GMT\ncontent-type: text/html; charset=utf-8\nvary: Accept-Encoding\ncross-origin-opener-policy: same-origin\ncross-origin-resource-policy: same-origin\norigin-agent-cluster: ?1\nreferrer-policy: no-referrer\nstrict-transport-security: max-age=15552000; includeSubDomains\nx-content-type-options: nosniff\nx-dns-prefetch-control: off\nx-download-options: noopen\nx-frame-options: SAMEORIGIN\nx-permitted-cross-domain-policies: none\nx-xss-protection: 0\nratelimit-policy: 300;w=60\nratelimit-limit: 300\nratelimit-remaining: 299\nratelimit-reset: 60\nset-cookie: thsafe_app_sid=s%3AEBBVfWRuQJczYRFARBHzkjYmMx_sfrr5.cQ2aBqmAzds1OPueXYfv7zbB0yPY%2Bt5qc%2FIIPpEwsaU; Path=/; Expires=Fri, 07 Aug 2026 23:11:02 GMT; HttpOnly; Secure; SameSite=Lax\nplatform: hostinger\npanel: hpanel\ncontent-security-policy: upgrade-insecure-requests\nserver: hcdn\nx-hcdn-request-id: 630cc0615a0cf46d42a02150a328441b-phx-edge6\nx-hcdn-cache-status: DYNAMIC\nx-hcdn-upstream-rt: 0.226\n\n",
     "body": null,
     "error": ""
   },
   "health": {
     "status": 200,
-    "headers": "HTTP/2 200 \ndate: Fri, 07 Aug 2026 13:00:57 GMT\ncontent-type: application/json; charset=utf-8\nvary: Accept-Encoding\ncross-origin-opener-policy: same-origin\ncross-origin-resource-policy: same-origin\norigin-agent-cluster: ?1\nreferrer-policy: no-referrer\nstrict-transport-security: max-age=15552000; includeSubDomains\nx-content-type-options: nosniff\nx-dns-prefetch-control: off\nx-download-options: noopen\nx-frame-options: SAMEORIGIN\nx-permitted-cross-domain-policies: none\nx-xss-protection: 0\nratelimit-policy: 300;w=60\nratelimit-limit: 300\nratelimit-remaining: 298\nratelimit-reset: 60\nplatform: hostinger\npanel: hpanel\ncontent-security-policy: upgrade-insecure-requests\nserver: hcdn\nx-hcdn-request-id: 0b905b1ad4e66fa90b02f8ef670a9bc4-kul-edge3\nx-hcdn-cache-status: DYNAMIC\nx-hcdn-upstream-rt: 0.357\n\n",
+    "headers": "HTTP/2 200 \ndate: Fri, 07 Aug 2026 13:11:02 GMT\ncontent-type: application/json; charset=utf-8\nvary: Accept-Encoding\ncross-origin-opener-policy: same-origin\ncross-origin-resource-policy: same-origin\norigin-agent-cluster: ?1\nreferrer-policy: no-referrer\nstrict-transport-security: max-age=15552000; includeSubDomains\nx-content-type-options: nosniff\nx-dns-prefetch-control: off\nx-download-options: noopen\nx-frame-options: SAMEORIGIN\nx-permitted-cross-domain-policies: none\nx-xss-protection: 0\nratelimit-policy: 300;w=60\nratelimit-limit: 300\nratelimit-remaining: 298\nratelimit-reset: 60\nplatform: hostinger\npanel: hpanel\ncontent-security-policy: upgrade-insecure-requests\nserver: hcdn\nx-hcdn-request-id: 8fab0c5d894e8e9372805509c850e749-phx-edge5\nx-hcdn-cache-status: DYNAMIC\nx-hcdn-upstream-rt: 0.183\n\n",
     "body": {
       "ok": true,
       "service": "thsafe-app",
       "node": "v22.18.0",
       "env": "production",
-      "uptime_seconds": 2
+      "uptime_seconds": 52,
+      "finance_boot": {
+        "mode": "finance",
+        "error": null
+      }
     },
     "error": ""
   },
   "finance": {
     "status": 200,
-    "headers": "HTTP/2 200 \ndate: Fri, 07 Aug 2026 13:00:58 GMT\ncontent-type: application/json; charset=utf-8\nvary: Accept-Encoding\ncross-origin-opener-policy: same-origin\ncross-origin-resource-policy: same-origin\norigin-agent-cluster: ?1\nreferrer-policy: no-referrer\nstrict-transport-security: max-age=15552000; includeSubDomains\nx-content-type-options: nosniff\nx-dns-prefetch-control: off\nx-download-options: noopen\nx-frame-options: SAMEORIGIN\nx-permitted-cross-domain-policies: none\nx-xss-protection: 0\nratelimit-policy: 300;w=60\nratelimit-limit: 300\nratelimit-remaining: 297\nratelimit-reset: 59\nplatform: hostinger\npanel: hpanel\ncontent-security-policy: upgrade-insecure-requests\nserver: hcdn\nx-hcdn-request-id: 710bd1975c1cfbe8d12ac8452e6eb9ef-kul-edge3\nx-hcdn-cache-status: DYNAMIC\nx-hcdn-upstream-rt: 0.565\n\n",
+    "headers": "HTTP/2 200 \ndate: Fri, 07 Aug 2026 13:11:03 GMT\ncontent-type: application/json; charset=utf-8\nvary: Accept-Encoding\ncross-origin-opener-policy: same-origin\ncross-origin-resource-policy: same-origin\norigin-agent-cluster: ?1\nreferrer-policy: no-referrer\nstrict-transport-security: max-age=15552000; includeSubDomains\nx-content-type-options: nosniff\nx-dns-prefetch-control: off\nx-download-options: noopen\nx-frame-options: SAMEORIGIN\nx-permitted-cross-domain-policies: none\nx-xss-protection: 0\nratelimit-policy: 300;w=60\nratelimit-limit: 300\nratelimit-remaining: 297\nratelimit-reset: 60\nplatform: hostinger\npanel: hpanel\ncontent-security-policy: upgrade-insecure-requests\nserver: hcdn\nx-hcdn-request-id: e51ea3a9cfeee3c45037431eeed0fa45-phx-edge8\nx-hcdn-cache-status: DYNAMIC\nx-hcdn-upstream-rt: 0.241\n\n",
     "body": {
       "ok": true,
       "service": "thsafe-app",
       "node": "v22.18.0",
-      "fetch_available": true,
-      "encryption_key_configured": true,
-      "tiny_app_credentials_configured": true,
+      "finance_boot": {
+        "mode": "finance",
+        "error": null
+      },
       "bootstrap": {
         "status": "ready",
-        "startedAt": "2026-08-07T13:00:58.165Z",
-        "finishedAt": "2026-08-07T13:00:58.226Z",
+        "startedAt": "2026-08-07T13:10:14.519Z",
+        "finishedAt": "2026-08-07T13:10:14.529Z",
         "dbVersion": "11.8.8-MariaDB-log",
         "currentMigration": null,
         "statementNumber": null,
@@ -44,46 +49,6 @@
         "error": null
       },
       "modules": [
-        {
-          "name": "companyAccess",
-          "ok": true
-        },
-        {
-          "name": "financeUtils",
-          "ok": true
-        },
-        {
-          "name": "integrationService",
-          "ok": true
-        },
-        {
-          "name": "jobService",
-          "ok": true
-        },
-        {
-          "name": "tinyApiClient",
-          "ok": true
-        },
-        {
-          "name": "tinyFinanceMapper",
-          "ok": true
-        },
-        {
-          "name": "tinyFinanceSync",
-          "ok": true
-        },
-        {
-          "name": "interHttpClient",
-          "ok": true
-        },
-        {
-          "name": "interFinanceMapper",
-          "ok": true
-        },
-        {
-          "name": "interSync",
-          "ok": true
-        },
         {
           "name": "financeRoutes",
           "ok": true
@@ -104,103 +69,13 @@
       "schema": {
         "ok": true,
         "db_version": "11.8.8-MariaDB-log",
-        "existing": [
-          "user_company_access",
-          "integration_secrets",
-          "integration_oauth_states",
-          "integration_sync_jobs",
-          "integration_sync_runs",
-          "finance_categories",
-          "financial_titles",
-          "financial_settlements",
-          "bank_accounts",
-          "bank_balance_snapshots",
-          "bank_transactions",
-          "bank_charges",
-          "reconciliation_matches",
-          "finance_adjustments"
-        ],
-        "missing": [],
-        "recorded_migrations": [
-          {
-            "filename": "001_schema.sql",
-            "applied_at": "2026-07-09T12:01:54.000Z"
-          },
-          {
-            "filename": "002_tiny_theme.sql",
-            "applied_at": "2026-07-09T12:01:54.000Z"
-          },
-          {
-            "filename": "003_needs_review.sql",
-            "applied_at": "2026-07-09T12:01:55.000Z"
-          },
-          {
-            "filename": "004_digital_archive.sql",
-            "applied_at": "2026-07-09T12:01:55.000Z"
-          },
-          {
-            "filename": "005_document_folders.sql",
-            "applied_at": "2026-07-09T12:03:14.000Z"
-          },
-          {
-            "filename": "006_document_ocr.sql",
-            "applied_at": "2026-07-09T12:03:14.000Z"
-          },
-          {
-            "filename": "006_finance_hub.sql",
-            "applied_at": "2026-08-07T12:32:43.000Z"
-          },
-          {
-            "filename": "007_finance_seed_categories.sql",
-            "applied_at": "2026-08-07T12:32:43.000Z"
-          }
-        ],
-        "integration_columns": [
-          {
-            "name": "integration_key",
-            "type": "varchar"
-          },
-          {
-            "name": "environment",
-            "type": "enum"
-          },
-          {
-            "name": "status",
-            "type": "enum"
-          },
-          {
-            "name": "external_tenant_id",
-            "type": "varchar"
-          },
-          {
-            "name": "public_key",
-            "type": "varchar"
-          },
-          {
-            "name": "last_success_at",
-            "type": "datetime"
-          },
-          {
-            "name": "last_error_at",
-            "type": "datetime"
-          }
-        ],
-        "integration_indexes": [
-          "uk_integrations_company_provider_key",
-          "uk_integrations_public_key"
-        ]
+        "existing_count": 14,
+        "missing": []
       },
       "queries": {
         "ok": true,
         "company_count": 2,
         "steps": [
-          {
-            "name": "integrations",
-            "ok": true,
-            "summary": {
-              "count": 0
-            }
-          },
           {
             "name": "categories",
             "ok": true,
@@ -212,31 +87,14 @@
             "name": "payables",
             "ok": true,
             "summary": {
-              "total": 0,
-              "returned": 0
+              "total": 0
             }
           },
           {
             "name": "receivables",
             "ok": true,
             "summary": {
-              "total": 0,
-              "returned": 0
-            }
-          },
-          {
-            "name": "bank_accounts",
-            "ok": true,
-            "summary": {
-              "count": 0
-            }
-          },
-          {
-            "name": "charges",
-            "ok": true,
-            "summary": {
-              "total": 0,
-              "returned": 0
+              "total": 0
             }
           },
           {
@@ -244,55 +102,19 @@
             "ok": true,
             "summary": {
               "cash_7_rows": 7,
-              "cash_30_rows": 30,
-              "alerts": 0
+              "cash_30_rows": 30
             }
           },
           {
             "name": "dre",
             "ok": true,
             "summary": {
-              "lines": 30,
-              "unclassified_count": 0
+              "lines": 30
             }
           }
         ]
       }
     },
-    "error": ""
-  },
-  "ntfy": {
-    "status": 200,
-    "headers": "HTTP/2 200 \nserver: nginx\ndate: Fri, 07 Aug 2026 13:00:58 GMT\ncontent-type: application/x-ndjson; charset=utf-8\naccess-control-allow-origin: *\n\n",
-    "body": [
-      {
-        "id": "VbmaPC7CzQ43",
-        "time": 1786105055,
-        "expires": 1786148255,
-        "event": "message",
-        "topic": "thsafe-runtime-c75fb0b0-9120-4cd8-850f-99fd22fc302d",
-        "title": "TH SAFE runtime diagnostic",
-        "message": "{\"checked_at\":\"2026-08-07T12:17:35.239Z\",\"node\":\"v22.18.0\",\"app_env\":\"production\",\"port\":3000,\"uptime_seconds\":16,\"probe\":{\"status\":0,\"error\":\"connect ECONNREFUSED 127.0.0.1:3000\",\"body\":null}}"
-      },
-      {
-        "id": "MZRlvWo4eNxX",
-        "time": 1786105642,
-        "expires": 1786148842,
-        "event": "message",
-        "topic": "thsafe-runtime-c75fb0b0-9120-4cd8-850f-99fd22fc302d",
-        "title": "TH SAFE runtime diagnostic",
-        "message": "{\"checked_at\":\"2026-08-07T12:27:22.583Z\",\"node\":\"v22.18.0\",\"app_env\":\"production\",\"port\":3000,\"uptime_seconds\":16,\"probe\":{\"status\":0,\"error\":\"connect ECONNREFUSED 127.0.0.1:3000\",\"body\":null}}"
-      },
-      {
-        "id": "hEHzoH7KThk7",
-        "time": 1786105936,
-        "expires": 1786149136,
-        "event": "message",
-        "topic": "thsafe-runtime-c75fb0b0-9120-4cd8-850f-99fd22fc302d",
-        "title": "TH SAFE runtime diagnostic",
-        "message": "{\"checked_at\":\"2026-08-07T12:32:16.428Z\",\"node\":\"v22.18.0\",\"app_env\":\"production\",\"port\":3000,\"uptime_seconds\":16,\"probe\":{\"status\":0,\"error\":\"connect ECONNREFUSED 127.0.0.1:3000\",\"body\":null}}"
-      }
-    ],
     "error": ""
   }
 }
