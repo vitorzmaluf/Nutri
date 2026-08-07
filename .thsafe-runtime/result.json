@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-08-07T13:11:03.164697+00:00",
+  "checked_at": "2026-08-07T13:14:43.653561+00:00",
   "login": {
     "status": 200,
-    "headers": "HTTP/2 200 \ndate: Fri, 07 Aug 2026 13:11:02 GMT\ncontent-type: text/html; charset=utf-8\nvary: Accept-Encoding\ncross-origin-opener-policy: same-origin\ncross-origin-resource-policy: same-origin\norigin-agent-cluster: ?1\nreferrer-policy: no-referrer\nstrict-transport-security: max-age=15552000; includeSubDomains\nx-content-type-options: nosniff\nx-dns-prefetch-control: off\nx-download-options: noopen\nx-frame-options: SAMEORIGIN\nx-permitted-cross-domain-policies: none\nx-xss-protection: 0\nratelimit-policy: 300;w=60\nratelimit-limit: 300\nratelimit-remaining: 299\nratelimit-reset: 60\nset-cookie: thsafe_app_sid=s%3AEBBVfWRuQJczYRFARBHzkjYmMx_sfrr5.cQ2aBqmAzds1OPueXYfv7zbB0yPY%2Bt5qc%2FIIPpEwsaU; Path=/; Expires=Fri, 07 Aug 2026 23:11:02 GMT; HttpOnly; Secure; SameSite=Lax\nplatform: hostinger\npanel: hpanel\ncontent-security-policy: upgrade-insecure-requests\nserver: hcdn\nx-hcdn-request-id: 630cc0615a0cf46d42a02150a328441b-phx-edge6\nx-hcdn-cache-status: DYNAMIC\nx-hcdn-upstream-rt: 0.226\n\n",
+    "headers": "HTTP/2 200 \ndate: Fri, 07 Aug 2026 13:14:43 GMT\ncontent-type: text/html; charset=utf-8\nvary: Accept-Encoding\ncross-origin-opener-policy: same-origin\ncross-origin-resource-policy: same-origin\norigin-agent-cluster: ?1\nreferrer-policy: no-referrer\nstrict-transport-security: max-age=15552000; includeSubDomains\nx-content-type-options: nosniff\nx-dns-prefetch-control: off\nx-download-options: noopen\nx-frame-options: SAMEORIGIN\nx-permitted-cross-domain-policies: none\nx-xss-protection: 0\nratelimit-policy: 300;w=60\nratelimit-limit: 300\nratelimit-remaining: 299\nratelimit-reset: 60\nset-cookie: thsafe_app_sid=s%3A2arhLDmO8UyDXYAXkB_b_5k03iY1H9UK.6iLHz%2FHIA8iYqSzhvlYxe33HVsU%2BSx5uuWW6rUl7Tnc; Path=/; Expires=Fri, 07 Aug 2026 23:14:43 GMT; HttpOnly; Secure; SameSite=Lax\nplatform: hostinger\npanel: hpanel\ncontent-security-policy: upgrade-insecure-requests\nserver: hcdn\nx-hcdn-request-id: 81e8dbcec8e44c37103babdd70470450-bos-edge6\nx-hcdn-cache-status: DYNAMIC\nx-hcdn-upstream-rt: 0.192\n\n",
     "body": null,
     "error": ""
   },
   "health": {
     "status": 200,
-    "headers": "HTTP/2 200 \ndate: Fri, 07 Aug 2026 13:11:02 GMT\ncontent-type: application/json; charset=utf-8\nvary: Accept-Encoding\ncross-origin-opener-policy: same-origin\ncross-origin-resource-policy: same-origin\norigin-agent-cluster: ?1\nreferrer-policy: no-referrer\nstrict-transport-security: max-age=15552000; includeSubDomains\nx-content-type-options: nosniff\nx-dns-prefetch-control: off\nx-download-options: noopen\nx-frame-options: SAMEORIGIN\nx-permitted-cross-domain-policies: none\nx-xss-protection: 0\nratelimit-policy: 300;w=60\nratelimit-limit: 300\nratelimit-remaining: 298\nratelimit-reset: 60\nplatform: hostinger\npanel: hpanel\ncontent-security-policy: upgrade-insecure-requests\nserver: hcdn\nx-hcdn-request-id: 8fab0c5d894e8e9372805509c850e749-phx-edge5\nx-hcdn-cache-status: DYNAMIC\nx-hcdn-upstream-rt: 0.183\n\n",
+    "headers": "HTTP/2 200 \ndate: Fri, 07 Aug 2026 13:14:43 GMT\ncontent-type: application/json; charset=utf-8\nvary: Accept-Encoding\ncross-origin-opener-policy: same-origin\ncross-origin-resource-policy: same-origin\norigin-agent-cluster: ?1\nreferrer-policy: no-referrer\nstrict-transport-security: max-age=15552000; includeSubDomains\nx-content-type-options: nosniff\nx-dns-prefetch-control: off\nx-download-options: noopen\nx-frame-options: SAMEORIGIN\nx-permitted-cross-domain-policies: none\nx-xss-protection: 0\nratelimit-policy: 300;w=60\nratelimit-limit: 300\nratelimit-remaining: 298\nratelimit-reset: 60\nplatform: hostinger\npanel: hpanel\ncontent-security-policy: upgrade-insecure-requests\nserver: hcdn\nx-hcdn-request-id: 7981cff2aaafc183cbdbd2338dd0eb58-bos-edge4\nx-hcdn-cache-status: DYNAMIC\nx-hcdn-upstream-rt: 0.125\n\n",
     "body": {
       "ok": true,
       "service": "thsafe-app",
       "node": "v22.18.0",
       "env": "production",
-      "uptime_seconds": 52,
+      "uptime_seconds": 5,
       "finance_boot": {
         "mode": "finance",
         "error": null
@@ -24,7 +24,7 @@
   },
   "finance": {
     "status": 200,
-    "headers": "HTTP/2 200 \ndate: Fri, 07 Aug 2026 13:11:03 GMT\ncontent-type: application/json; charset=utf-8\nvary: Accept-Encoding\ncross-origin-opener-policy: same-origin\ncross-origin-resource-policy: same-origin\norigin-agent-cluster: ?1\nreferrer-policy: no-referrer\nstrict-transport-security: max-age=15552000; includeSubDomains\nx-content-type-options: nosniff\nx-dns-prefetch-control: off\nx-download-options: noopen\nx-frame-options: SAMEORIGIN\nx-permitted-cross-domain-policies: none\nx-xss-protection: 0\nratelimit-policy: 300;w=60\nratelimit-limit: 300\nratelimit-remaining: 297\nratelimit-reset: 60\nplatform: hostinger\npanel: hpanel\ncontent-security-policy: upgrade-insecure-requests\nserver: hcdn\nx-hcdn-request-id: e51ea3a9cfeee3c45037431eeed0fa45-phx-edge8\nx-hcdn-cache-status: DYNAMIC\nx-hcdn-upstream-rt: 0.241\n\n",
+    "headers": "HTTP/2 200 \ndate: Fri, 07 Aug 2026 13:14:43 GMT\ncontent-type: application/json; charset=utf-8\nvary: Accept-Encoding\ncross-origin-opener-policy: same-origin\ncross-origin-resource-policy: same-origin\norigin-agent-cluster: ?1\nreferrer-policy: no-referrer\nstrict-transport-security: max-age=15552000; includeSubDomains\nx-content-type-options: nosniff\nx-dns-prefetch-control: off\nx-download-options: noopen\nx-frame-options: SAMEORIGIN\nx-permitted-cross-domain-policies: none\nx-xss-protection: 0\nratelimit-policy: 300;w=60\nratelimit-limit: 300\nratelimit-remaining: 297\nratelimit-reset: 60\nplatform: hostinger\npanel: hpanel\ncontent-security-policy: upgrade-insecure-requests\nserver: hcdn\nx-hcdn-request-id: e43e4a15fcf570419453715dbeeb671a-bos-edge1\nx-hcdn-cache-status: DYNAMIC\nx-hcdn-upstream-rt: 0.189\n\n",
     "body": {
       "ok": true,
       "service": "thsafe-app",
@@ -35,8 +35,8 @@
       },
       "bootstrap": {
         "status": "ready",
-        "startedAt": "2026-08-07T13:10:14.519Z",
-        "finishedAt": "2026-08-07T13:10:14.529Z",
+        "startedAt": "2026-08-07T13:14:40.649Z",
+        "finishedAt": "2026-08-07T13:14:40.668Z",
         "dbVersion": "11.8.8-MariaDB-log",
         "currentMigration": null,
         "statementNumber": null,
